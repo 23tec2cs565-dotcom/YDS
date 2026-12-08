@@ -363,11 +363,8 @@ export const BeforeAfterSlider: React.FC<{ items?: ComparisonItem[] }> = ({
                     className="flex items-center gap-2 text-[10px] sm:text-xs font-mono text-gray-500"
                     aria-label="Turnkey project delivered on time"
                   >
-                    <span className="relative flex h-2 w-2" aria-hidden="true">
-                      <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-emerald-400 opacity-50" />
-                      <span className="relative inline-flex h-2 w-2 rounded-full bg-emerald-500" />
-                    </span>
-                    <span>Turnkey <span className="text-gray-700">· On-Time</span></span>
+                    
+                    <span className="text- font-bold">Turnkey</span> <span className="text-gray-700 font-bold">· On-Time</span>
                   </p>
 
                   <Link

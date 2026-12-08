@@ -84,18 +84,15 @@ const Footer: React.FC = () => {
       {/* ── Top Architectural Metadata Strip ── */}
       <div className="relative z-10 border-b border-white/10 bg-white/[0.02] backdrop-blur-sm px-4 sm:px-8 py-3.5 text-[11px] font-mono tracking-widest text-stonecream/60 uppercase flex flex-wrap justify-between items-center gap-4">
         <div className="flex items-center gap-3">
-          <span className="relative flex h-2 w-2">
-            <span className="animate-spin absolute inline-flex h-full w-full rounded-full bg-brass-400 opacity-75" />
-            <span className="relative inline-flex rounded-full h-2 w-2 bg-brass-400" />
-          </span>
+
           <span className="text-white/80 font-medium">YOUNICK DESIGN STUDIO • JAIPUR ARCHITECTURE &amp; LUXURY INTERIORS</span>
         </div>
         <div className="flex items-center gap-4 sm:gap-6 text-stonecream/70">
-          <span>{projects.length}+ SIGNATURE PROJECTS</span>
+          <span className="font-bold">{projects.length}+ SIGNATURE PROJECTS</span>
           <span className="text-white/20">•</span>
-          <span>TURNKEY EXECUTION</span>
+          <span className="font-bold">TURNKEY EXECUTION</span>
           <span className="text-white/20">•</span>
-          <span>BESPOKE CRAFTSMANSHIP</span>
+          <span className="font-bold">BESPOKE CRAFTSMANSHIP</span>
         </div>
       </div>
 
@@ -111,8 +108,8 @@ const Footer: React.FC = () => {
           <div className="relative flex flex-col gap-8 lg:flex-row lg:items-center lg:justify-between">
             {/* Left: Eyebrow + Headline + Copy */}
             <div className="max-w-3xl">
-              <span className="font-mono text-xs uppercase tracking-widest text-brass-400 block mb-3 sm:mb-4">
-                ✦ Younick Design Studio • Jaipur
+              <span className="font-mono text-xl uppercase tracking-widest text-brass-400 block mb-3 sm:mb-4 ">
+                 Younick Design Studio • Jaipur
               </span>
               <h2 className="font-serif text-3xl sm:text-5xl md:text-6xl font-normal leading-tight tracking-tight text-white">
                 Every great space starts with a <br className="hidden sm:inline" />

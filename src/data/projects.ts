@@ -1,3 +1,11 @@
+export interface ProjectReview {
+  quote: string;
+  author: string;
+  role?: string;
+  rating?: number;
+  date?: string;
+}
+
 export interface Project {
   id: string;
   slug: string;
@@ -20,6 +28,7 @@ export interface Project {
   subtitle?: string;
   link?: string;
   tech?: string[];
+  review?: ProjectReview;
 }
 
 export const projects: Project[] = [

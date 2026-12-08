@@ -58,7 +58,8 @@ export function useProjects() {
       seoDescription,
       seoKeywords,
       seoLocality,
-      imageAlt
+      imageAlt,
+      review
     }`;
 
     sanityClient
@@ -91,7 +92,8 @@ export function useProjects() {
             seoDescription: p.seoDescription,
             seoKeywords: p.seoKeywords,
             seoLocality: p.seoLocality,
-            imageAlt: p.imageAlt
+            imageAlt: p.imageAlt,
+            review: p.review
           }));
           cachedProjects = mapped;
           setData(mapped);
